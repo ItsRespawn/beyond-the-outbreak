@@ -9,8 +9,6 @@ Welcome to Beyond the Outbreak, a DayZ gaming community dedicated to immersive s
 ### Pripyat — PvE Survival
 Explore, build, trade, and survive in a custom PvE environment designed for adventure and community interaction.
 
-### Nasdara (Badlands DLC) — PvE
-A new survival experience is coming to Beyond the Outbreak. Stay tuned for announcements, server details, and upcoming features.
 
 ## Community
 
