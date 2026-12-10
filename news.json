@@ -20,75 +20,9 @@
     "server": "Pripyat",
     "title": "PRIPYAT DELTA REPLACES DEER ISLE — SERVER 01 UPDATE",
     "summary": "Deer Isle has been retired and replaced with Pripyat Delta at 45.59.162.14:2302. Reactor 4 has a 1,000 m radiation hazard, and the black market is permanently gassed. View the new 19-mod list and Terje survival guides.",
-    "content": "SURVIVORS — SERVER 01 HAS MOVED TO PRIPYAT DELTA!\n\nDeer Isle is no longer our active Server 01 map. We have replaced it with Pripyat Delta while keeping the existing connection address:\n\nSERVER 01: PRIPYAT DELTA\nCONNECT: 45.59.162.14:2302\nMODS: 19 currently listed\n\n⚠️ REACTOR 4: A 1,000-meter area around Reactor 4 is radioactive. Enter with appropriate equipment and a dosimeter, and plan to decontaminate exposed gear.\n\n☣️ BLACK MARKET: Permanently gassed. Do not expect the contaminated area to clear. Bring appropriate protective gear before entering.\n\nOur updated website includes the Pripyat server page, a searchable 19-mod directory, and a new survival guide with the official Terje Radiation, Medicine, and Skills references.\n\nNasdara remains active as Server 02. Thank you for adapting with us — more Pripyat information will follow as we continue preparing the experience.\n\nSurvive. Adapt. Overcome.\n— Respawn / Beyond the Outbreak Administration",
+    "content": "SURVIVORS — SERVER 01 HAS MOVED TO PRIPYAT DELTA!\n\nDeer Isle is no longer our active Server 01 map. We have replaced it with Pripyat Delta while keeping the existing connection address:\n\nSERVER 01: PRIPYAT DELTA\nCONNECT: 45.59.162.14:2302\nMODS: 19 currently listed\n\n⚠️ REACTOR 4: A 1,000-meter area around Reactor 4 is radioactive. Enter with appropriate equipment and a dosimeter, and plan to decontaminate exposed gear.\n\n☣️ BLACK MARKET: Permanently gassed. Do not expect the contaminated area to clear. Bring appropriate protective gear before entering.\n\nOur updated website includes the Pripyat server page, a searchable 19-mod directory, and a new survival guide with the official Terje Radiation, Medicine, and Skills references.\n\nThank you for adapting with us — more Pripyat information will follow as we continue preparing the experience.\n\nSurvive. Adapt. Overcome.\n— Respawn / Beyond the Outbreak Administration",
     "link": "pripyat.html",
     "linkText": "Explore Pripyat Delta"
-  },
-  {
-    "id": "nasdara-pve-officially-open-2026-10-17",
-    "date": "2026-10-17",
-    "category": "Announcement",
-    "server": "Badlands",
-    "title": "NASDARA IS NOW OPEN — PVE SURVIVAL IS LIVE!",
-    "summary": "Nasdara (Badlands DLC) is officially open! Join our PvE server at 45.59.162.11:2491. The 13-mod list and survival guide are available on our website.",
-    "content": "THE WAIT IS OVER — NASDARA IS OFFICIALLY OPEN!\n\nSurvivors, Beyond the Outbreak's Nasdara server is now LIVE and open to everyone!\n\nMAP: Nasdara (Badlands DLC)\nGAMEPLAY: PvE survival\nCONNECT: 45.59.162.11:2491\nMODS: 13 listed — use your DayZ launcher to set up the required DLC and mods.\n\nExplore the desert, search for water trucks, restore wells, prepare for sandstorms, manage heatstroke, and build your story in the Badlands. Our full Nasdara survival guide and mod directory are available on the website.\n\nDeer Isle remains in DayZ 1.30 BETA testing. We'll announce its transition to Alpha separately when it's ready.\n\nThank you to everyone for your patience and support during the launch. We can't wait to see you out there!\n\nSurvive. Adapt. Overcome.\n— Respawn / Beyond the Outbreak Administration",
-    "link": "badlands.html",
-    "linkText": "Join Nasdara Now"
-  },
-  {
-    "id": "deerisle-dayz-130-beta-testing-2026-10-17",
-    "date": "2026-10-17",
-    "category": "Announcement",
-    "server": "Deer Isle",
-    "title": "DEER ISLE — DAYZ 1.30 BETA TESTING NOW",
-    "summary": "Deer Isle is currently in Beta on DayZ 1.30. Some mods and features may be broken. Play at your own risk; admin support is limited while fixes continue and Nasdara is prepared for tonight.",
-    "content": "SURVIVORS — DEER ISLE STATUS UPDATE\n\nDeer Isle is currently in BETA testing on DayZ 1.30. We are actively testing the server and waiting for mod creators to release their compatibility updates before we move into our next Alpha phase.\n\n⚠️ IMPORTANT: Some features, mods, and game systems are probably broken or unstable. If you choose to play during beta, you do so at your own risk.\n\n🛠️ ADMIN SUPPORT IS LIMITED: I am currently focusing on testing, troubleshooting, and fixing the server, while also preparing Nasdara for tonight's release. Please do not expect normal admin response times or automatic replacements during this testing period.\n\nThe Deer Isle mod directory has also been updated to reflect the current 53-mod lineup.\n\nThank you for your patience and understanding. Another official announcement will be posted when Alpha is ready to launch.\n\n— Respawn / Beyond the Outbreak Administration",
-    "link": "deerisle.html",
-    "linkText": "View Deer Isle Beta Status"
-  },
-  {
-    "id": "nasdara-badlands-rescheduled-oct17-2026",
-    "date": "2026-10-15",
-    "category": "Event",
-    "server": "Badlands",
-    "title": "SCHEDULE UPDATE — NASDARA OPENS OCTOBER 17",
-    "summary": "Nasdara (Badlands DLC) opening has moved to Saturday, October 17 at 8:00 PM Eastern.",
-    "content": "SCHEDULE CHANGE — NASDARA (BADLANDS DLC)\n\nOur Nasdara server is now scheduled to launch Saturday, October 17, 2026 at 8:00 PM Eastern Time (EDT), instead of October 16.\n\nPlease watch the updated launch countdown and our Discord for confirmed availability and connection details.\n\n— Beyond the Outbreak Administration",
-    "link": "badlands.html",
-    "linkText": "View Nasdara Launch"
-  },
-  {
-    "id": "deerisle-130-reopening-oct16-2026",
-    "date": "2026-10-15",
-    "category": "Announcement",
-    "server": "Deer Isle",
-    "title": "DEER ISLE RETURNS — OCTOBER 16 AT 8 PM ET",
-    "summary": "DayZ 1.30 server maintenance is scheduled to be completed and Deer Isle back online Friday, October 16 at 8:00 PM Eastern.",
-    "content": "DEER ISLE — DAYZ 1.30 UPDATE\n\nThe Deer Isle wipe and update work is underway. Our planned completion and reopening time is Friday, October 16, 2026 at 8:00 PM Eastern Time (EDT).\n\nPlease watch Discord for our confirmation when the server is online and ready to join. We appreciate your patience!\n\n— Beyond the Outbreak Administration",
-    "link": "deerisle.html",
-    "linkText": "View Deer Isle"
-  },
-  {
-    "id": "badlands-opening-day-2026-10-16",
-    "date": "2026-10-10",
-    "category": "Event",
-    "server": "Badlands",
-    "title": "NASDARA GRAND OPENING — OCTOBER 17 (COMPLETED)",
-    "summary": "Nasdara's October 17 grand opening has taken place. The PvE server is now open at 45.59.162.11:2491.",
-    "content": "Nasdara officially opened October 17, 2026. The server is now active and open for PvE survival at 45.59.162.11:2491. See the latest launch announcement for connection instructions.",
-    "link": "badlands.html",
-    "linkText": "Explore Nasdara"
-  },
-  {
-    "id": "deerisle-130-wipe-discord-2026-10-15",
-    "date": "2026-10-10",
-    "category": "Announcement",
-    "server": "Deer Isle",
-    "title": "Deer Isle Wipe — October 15 at 4:30 PM ET",
-    "summary": "DayZ 1.30 wipe and maintenance began October 15. Deer Isle is scheduled to return Friday, October 16 at 8:00 PM Eastern.",
-    "content": "DayZ 1.30 update schedule:\n\nDeer Isle wipe and maintenance began Thursday, October 15.\n\nThe server is scheduled to be completed and back online Friday, October 16, 2026, at 8:00 PM Eastern Time (EDT).\n\nPlease watch Discord for confirmation that the server is available. Thank you for your patience.",
-    "link": "deerisle.html",
-    "linkText": "View Deer Isle Server"
   },
   {
     "id": "news-hub",
@@ -102,36 +36,14 @@
     "linkText": "Join our Discord"
   },
   {
-    "id": "deerisle-field-guide",
-    "date": "2026-10-10",
-    "category": "Guide",
-    "server": "Deer Isle",
-    "title": "Deer Isle Field Guide Is Available",
-    "summary": "Find survival advice for dangerous AI encounters, medical systems, blood types, house materials, and more.",
-    "content": "The Deer Isle Tips & Tricks resource includes Terje medicine and skills references, an AI detection radio guide, blood compatibility, House A–G and RaG Hunting Cabin build costs, and survival advice for new players.\n\nVisit the complete field guide before your next run.",
-    "link": "deerisle-tips.html",
-    "linkText": "Open the Deer Isle guide"
-  },
-  {
     "id": "universal-rulebook",
     "date": "2026-10-10",
     "category": "Announcement",
     "server": "All Servers",
     "title": "One Rulebook for Every Server",
-    "summary": "The official Beyond the Outbreak rules are now organized in one place for Deer Isle and Badlands.",
-    "content": "Both Deer Isle and Badlands use the same community-wide rulebook. Please review the full rules before joining.\n\nPlayers must also react to the final rules message in Discord to acknowledge they have read the current rules.",
+    "summary": "Pripyat Delta follows the Beyond the Outbreak community rules. Please review them before joining.",
+    "content": "Pripyat Delta follows the Beyond the Outbreak community rulebook. Review the current rules before joining, and acknowledge them in Discord as staff directs.",
     "link": "rules.html",
     "linkText": "Read the universal rules"
-  },
-  {
-    "id": "badlands-watch",
-    "date": "2026-10-10",
-    "category": "Announcement",
-    "server": "Badlands",
-    "title": "Nasdara Opening Date Updated",
-    "summary": "The original October 16 date has been moved. Nasdara (Badlands DLC) is scheduled for Saturday, October 17, 2026 at 8:00 PM Eastern.",
-    "content": "Updated schedule: Beyond the Outbreak's Nasdara server (Badlands DLC) opens Saturday, October 17, 2026 at 8 PM Eastern (EDT). See the updated opening event and server page for details.",
-    "link": "badlands.html",
-    "linkText": "Explore Nasdara"
   }
 ]
