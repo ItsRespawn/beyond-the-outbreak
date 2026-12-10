@@ -9,6 +9,5 @@ window.BTO_SETTINGS = {
   discordInvite: "https://discord.gg/fExaxbAFyr",                // Full Discord invite URL
   supportLink: "",                   // Optional external support/donation page
   pripyatAddress: "45.59.162.14:2302",                 // Server 01: Pripyat Delta PvE
-  badlandsAddress: "45.59.162.11:2491",               // Nasdara (Badlands DLC), PvE
   communityEmail: ""                 // Optional public contact email
 };
