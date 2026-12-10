@@ -17,7 +17,7 @@ from pathlib import Path
 
 SITE_URL = "https://itsrespawn.github.io/beyond-the-outbreak"
 CATEGORIES = {"Announcement", "Event", "Patch Notes", "Maintenance", "Guide"}
-SERVERS = {"All Servers", "Pripyat", "Deer Isle", "Badlands"}
+SERVERS = {"All Servers", "Pripyat", "Deer Isle"}
 VALID_ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 VALID_SHA = re.compile(r"^[0-9a-f]{40}$")
 
